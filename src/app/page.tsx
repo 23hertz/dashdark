@@ -11,11 +11,7 @@ export default function Home() {
       <Wrapper/>
       
 
-      {/* <Header/> */}
-      {/* <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <FontAwesomeIcon icon={faThumbsUp} />
-        <h1 className="text-4xl font-mona font-extrabold">Hellow world</h1>
-      </main> */}
+      
     </div>
   );
 }
